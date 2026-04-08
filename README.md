@@ -1,0 +1,2 @@
+# GenAI
+Starting exploring GenAI.
